@@ -1,0 +1,434 @@
+{
+    "common": {
+        "is_library": false,
+        "clean": false,
+        "debug": false,
+        "packages": [
+            "ParticuleEngine"
+        ],
+        "source_files": [
+            "Sources/src/main.cpp",
+            "Sources/src/Sys/Window.cpp",
+            "Sources/src/Sys/Button.cpp",
+            "Sources/src/Sys/Level.cpp",
+            "Sources/src/Components/Tilemap.cpp",
+            "Sources/src/Components/IsoEntity.cpp",
+            "Sources/src/Components/Editor.cpp",
+            "Sources/src/Components/Entities/Monsters/Slime.cpp",
+            "Sources/src/Components/MainMenu/Avatar.cpp",
+            "Sources/src/Components/MainMenu/Levels.cpp",
+            "Sources/src/Components/MainMenu/Main.cpp",
+            "Sources/src/Components/MainMenu/NewLevel.cpp",
+            "Sources/src/Components/MainMenu/Options.cpp",
+            "Sources/src/Components/MainMenu/Performances.cpp"
+        ],
+        "include_paths": [
+            "Sources/include"
+        ],
+        "library_paths": [],
+        "defines": {},
+        "output_file": "output",
+        "build_dir": "build",
+        "bin_dir": "bin",
+        "output_assets_dir": "assets",
+        "project_name": "MyApp",
+        "custom_makeconfig": []
+    },
+    "Casio.CG": {
+        "output_file": "Arboris",
+        "output_assets_dir": "ARBORIS_DATAS",
+        "lib_api": "Gint",
+        "libraries": [],
+        "compile_flags": "",
+        "link_flags": "",
+        "assets_files": {
+            "textures": [
+                {
+                    "path": "Assets/common/map/tilesheet.png",
+                    "reference_path": "assets/map/tilesheet.png",
+                    "format": "rgb565",
+                    "alpha": true,
+                    "external": false,
+                    "include_sprites": false
+                },
+                {
+                    "path": "Assets/common/entities/players.png",
+                    "reference_path": "assets/entities/players.png",
+                    "format": "rgb565",
+                    "alpha": true,
+                    "external": false,
+                    "include_sprites": true
+                },
+                {
+                    "path": "Assets/common/entities/objectifs.png",
+                    "reference_path": "assets/entities/objectifs.png",
+                    "format": "rgb565",
+                    "alpha": true,
+                    "external": false,
+                    "include_sprites": true
+                },
+                {
+                    "path": "Assets/common/entities/monsters.png",
+                    "reference_path": "assets/entities/monsters.png",
+                    "format": "rgb565",
+                    "alpha": true,
+                    "external": false,
+                    "include_sprites": true
+                }
+            ],
+            "fonts": [
+                {
+                    "path": "Assets/common/fonts/Frozito-eZ99g.ttf",
+                    "reference_path": "assets/fonts/Frozito.ttf",
+                    "resolution": 64,
+                    "charset": "Arboris"
+                },
+                {
+                    "path": "Assets/common/fonts/Fantaisieartistique-47GW.ttf",
+                    "reference_path": "assets/fonts/Fantaisieartistique.ttf",
+                    "resolution": 32,
+                    "charset": "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz :<>é!"
+                },
+                {
+                    "path": "Assets/common/fonts/NineteenEightySeven-MzMJ.ttf",
+                    "reference_path": "assets/fonts/Nineteen.ttf",
+                    "resolution": 8,
+                    "charset": "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz[]- é"
+                }
+            ],
+            "other": []
+        },
+        "inputs": {
+            "UP": [
+                "Keyboard",
+                [
+                    "Button",
+                    {
+                        "keycode": "KEY_UP"
+                    }
+                ]
+            ],
+            "DOWN": [
+                "Keyboard",
+                [
+                    "Button",
+                    {
+                        "keycode": "KEY_DOWN"
+                    }
+                ]
+            ],
+            "LEFT": [
+                "Keyboard",
+                [
+                    "Button",
+                    {
+                        "keycode": "KEY_LEFT"
+                    }
+                ]
+            ],
+            "RIGHT": [
+                "Keyboard",
+                [
+                    "Button",
+                    {
+                        "keycode": "KEY_RIGHT"
+                    }
+                ]
+            ],
+            "USE_ITEM": [
+                "Keyboard",
+                [
+                    "Button",
+                    {
+                        "keycode": "KEY_EXE"
+                    }
+                ]
+            ],
+            "VIEW_CHANGE": [
+                "Keyboard",
+                [
+                    "Button",
+                    {
+                        "keycode": "KEY_SHIFT"
+                    }
+                ]
+            ],
+            "PAUSE": [
+                "Keyboard",
+                [
+                    "Button",
+                    {
+                        "keycode": "KEY_MENU"
+                    }
+                ]
+            ],
+            "VALIDATE": [
+                "Keyboard",
+                [
+                    "Button",
+                    {
+                        "keycode": "KEY_EXE"
+                    }
+                ]
+            ]
+        },
+        "display_name": "",
+        "icon_uns": "Assets/cg/icon-uns.png",
+        "icon_sel": "Assets/cg/icon-sel.png",
+        "memtrack": false
+    },
+    "Linux": {
+        "output_file": "Arboris",
+        "output_assets_dir": "datas",
+        "compile_flags": "-g3 -O0",
+        "link_flags": "",
+        "assets_files": {
+            "textures": [
+                {
+                    "path": "Assets/common/map/tilesheet.png",
+                    "reference_path": "assets/map/tilesheet.png",
+                    "include_sprites": false
+                },
+                {
+                    "path": "Assets/common/entities/players.png",
+                    "reference_path": "assets/entities/players.png",
+                    "include_sprites": true
+                },
+                {
+                    "path": "Assets/common/entities/objectifs.png",
+                    "reference_path": "assets/entities/objectifs.png",
+                    "include_sprites": true
+                },
+                {
+                    "path": "Assets/common/entities/monsters.png",
+                    "reference_path": "assets/entities/monsters.png",
+                    "include_sprites": true
+                }
+            ],
+            "fonts": [
+                {
+                    "path": "Assets/common/fonts/Frozito-eZ99g.ttf",
+                    "reference_path": "assets/fonts/Frozito.ttf",
+                    "resolution": 64,
+                    "charset": "Arboris"
+                },
+                {
+                    "path": "Assets/common/fonts/Fantaisieartistique-47GW.ttf",
+                    "reference_path": "assets/fonts/Fantaisieartistique.ttf",
+                    "resolution": 32,
+                    "charset": "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz :<>é!"
+                },
+                {
+                    "path": "Assets/common/fonts/NineteenEightySeven-MzMJ.ttf",
+                    "reference_path": "assets/fonts/Nineteen.ttf",
+                    "resolution": 8,
+                    "charset": "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz[]- é"
+                }
+            ],
+            "audio": [],
+            "other": []
+        },
+        "inputs": {
+            "UP": [
+                "Keyboard",
+                [
+                    "Button",
+                    {
+                        "keycode": "SDLK_UP"
+                    }
+                ]
+            ],
+            "DOWN": [
+                "Keyboard",
+                [
+                    "Button",
+                    {
+                        "keycode": "SDLK_DOWN"
+                    }
+                ]
+            ],
+            "LEFT": [
+                "Keyboard",
+                [
+                    "Button",
+                    {
+                        "keycode": "SDLK_LEFT"
+                    }
+                ]
+            ],
+            "RIGHT": [
+                "Keyboard",
+                [
+                    "Button",
+                    {
+                        "keycode": "SDLK_RIGHT"
+                    }
+                ]
+            ],
+            "USE_ITEM": [
+                "Keyboard",
+                [
+                    "Button",
+                    {
+                        "keycode": "SDLK_RETURN"
+                    }
+                ]
+            ],
+            "VIEW_CHANGE": [
+                "Keyboard",
+                [
+                    "Button",
+                    {
+                        "keycode": "SDLK_SPACE"
+                    }
+                ]
+            ],
+            "PAUSE": [
+                "Keyboard",
+                [
+                    "Button",
+                    {
+                        "keycode": "SDLK_ESCAPE"
+                    }
+                ]
+            ],
+            "MOUSE": [
+                "Mouse",
+                [
+                    "Pointer",
+                    {}
+                ]
+            ]
+        },
+        "icon": "Assets/win/icon.png",
+        "console": false,
+        "lib_api": "SDL2"
+    },
+    "Windows": {
+        "output_file": "Arboris",
+        "output_assets_dir": "datas",
+        "assets_files": {
+            "textures": [
+                {
+                    "path": "Assets/common/map/tilesheet.png",
+                    "reference_path": "assets/map/tilesheet.png",
+                    "include_sprites": false
+                },
+                {
+                    "path": "Assets/common/entities/players.png",
+                    "reference_path": "assets/entities/players.png",
+                    "include_sprites": true
+                },
+                {
+                    "path": "Assets/common/entities/objectifs.png",
+                    "reference_path": "assets/entities/objectifs.png",
+                    "include_sprites": true
+                },
+                {
+                    "path": "Assets/common/entities/monsters.png",
+                    "reference_path": "assets/entities/monsters.png",
+                    "include_sprites": true
+                }
+            ],
+            "fonts": [
+                {
+                    "path": "Assets/common/fonts/Frozito-eZ99g.ttf",
+                    "reference_path": "assets/fonts/Frozito.ttf",
+                    "resolution": 64,
+                    "charset": "Arboris"
+                },
+                {
+                    "path": "Assets/common/fonts/Fantaisieartistique-47GW.ttf",
+                    "reference_path": "assets/fonts/Fantaisieartistique.ttf",
+                    "resolution": 32,
+                    "charset": "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz :<>é!"
+                },
+                {
+                    "path": "Assets/common/fonts/NineteenEightySeven-MzMJ.ttf",
+                    "reference_path": "assets/fonts/Nineteen.ttf",
+                    "resolution": 8,
+                    "charset": "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz[]- é"
+                }
+            ],
+            "audio": [],
+            "other": []
+        },
+        "inputs": {
+            "UP": [
+                "Keyboard",
+                [
+                    "Button",
+                    {
+                        "keycode": "SDLK_UP"
+                    }
+                ]
+            ],
+            "DOWN": [
+                "Keyboard",
+                [
+                    "Button",
+                    {
+                        "keycode": "SDLK_DOWN"
+                    }
+                ]
+            ],
+            "LEFT": [
+                "Keyboard",
+                [
+                    "Button",
+                    {
+                        "keycode": "SDLK_LEFT"
+                    }
+                ]
+            ],
+            "RIGHT": [
+                "Keyboard",
+                [
+                    "Button",
+                    {
+                        "keycode": "SDLK_RIGHT"
+                    }
+                ]
+            ],
+            "USE_ITEM": [
+                "Keyboard",
+                [
+                    "Button",
+                    {
+                        "keycode": "SDLK_RETURN"
+                    }
+                ]
+            ],
+            "VIEW_CHANGE": [
+                "Keyboard",
+                [
+                    "Button",
+                    {
+                        "keycode": "SDLK_SPACE"
+                    }
+                ]
+            ],
+            "PAUSE": [
+                "Keyboard",
+                [
+                    "Button",
+                    {
+                        "keycode": "SDLK_ESCAPE"
+                    }
+                ]
+            ],
+            "MOUSE": [
+                "Mouse",
+                [
+                    "Pointer",
+                    {}
+                ]
+            ]
+        },
+        "icon": "Assets/win/icon.ico",
+        "console": false,
+        "architecture": "x64",
+        "lib_api": "SDL2",
+        "compiler": "MSVC"
+    }
+}
